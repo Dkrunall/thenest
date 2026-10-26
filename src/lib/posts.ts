@@ -10,6 +10,22 @@ export type Post = {
 // Newest first — this order is used on the blog index.
 export const posts: Post[] = [
   {
+    slug: "the-nest-at-waikiki-rooftop-reopening-andheri-east",
+    title: "Something New Is Taking Shape: Meet The Nest at Waikiki, Andheri East's Skyline Sanctuary, Back for the Season",
+    excerpt:
+      "The Nest at Waikiki, the Peninsula Grand rooftop in Andheri East, reopens on 28th October 2026 after the monsoon. Explore the menu, the tiki bar and how to book your table.",
+    tags: ["Reopening", "Rooftop Dining", "Andheri East", "Tiki Cocktails"],
+    date: "2026-10-26",
+  },
+  {
+    slug: "rooftop-dining-andheri-east-nest-at-waikiki",
+    title: "Rooftop Evenings Reimagined: Dine, Sip and Unwind in Andheri East, Back Under Open Skies",
+    excerpt:
+      "Rooftop dining in Andheri East returns. Enjoy Japanese-Continental plates, tiki cocktails, DJ nights and skyline views at The Nest at Waikiki.",
+    tags: ["Rooftop Dining", "Andheri East", "Sunset Dinner", "DJ Nights"],
+    date: "2026-10-26",
+  },
+  {
     slug: "japanese-food-restaurant-andheri",
     title: "Japanese Food Restaurant Andheri: Where Japanese Flavours Meet Rooftop Dining",
     excerpt:
