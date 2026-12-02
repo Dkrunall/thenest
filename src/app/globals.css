@@ -257,7 +257,7 @@ body {
 .prose-nest {
   font-family: var(--font-inter), sans-serif;
   font-weight: 300;
-  color: rgba(252, 250, 247, 0.7);
+  color: rgba(36, 30, 21, 0.82);
   line-height: 1.85;
   font-size: 0.9375rem;
 }
@@ -270,7 +270,7 @@ body {
   font-family: var(--font-cormorant), serif;
   font-weight: 300;
   font-size: clamp(1.6rem, 3.5vw, 2.25rem);
-  color: #FCFAF7;
+  color: #241E15;
   margin-top: 3rem;
   margin-bottom: 1rem;
   line-height: 1.2;
@@ -286,8 +286,25 @@ body {
   position: relative;
   padding-left: 1.4rem;
   margin-bottom: 0.55rem;
-  color: rgba(252, 250, 247, 0.65);
+  color: rgba(36, 30, 21, 0.78);
   font-size: 0.9rem;
+}
+
+.prose-nest strong {
+  font-weight: 500;
+  color: #241E15;
+}
+
+.prose-nest a {
+  color: #510909;
+  text-decoration: underline;
+  text-decoration-color: rgba(81, 9, 9, 0.35);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.prose-nest a:hover {
+  text-decoration-color: #510909;
 }
 
 .prose-nest ul li::before {
